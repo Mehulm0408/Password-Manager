@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassX — Your Personal Password Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">PassX</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="wrapper">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Password Manager</h1>
+                <p class="tagline">
+                    Your digital safety starts here. Store, manage, and protect all your passwords in one secure vault.
+                </p>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <div class="card-section">
+                <h2>Your Passwords <span id="alert">(Copied!)</span></h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Website</th>
+                                <th>Username</th>
+                                <th>Password</th>
+                                <th>Delete</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- <tr>
+                                <td>Mehul</td>
+                                <td>Mehul1357</td>
+                                <td>••••••••</td>
+                                <td><button class="btn-small">🗑</button></td>
+                            </tr> -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card-section">
+                <h2>Add a Password</h2>
+                <form action="/submit" method="post" class="form-grid">
+                    <!-- Text input for Website -->
+                    <div class="form-control">
+                        <label for="website">Website</label>
+                        <input type="text" id="website" name="website" placeholder="e.g. Website.com" required>
+                    </div>
+                    <!-- Text input for Username -->
+                    <div class="form-control">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                    </div>
+                    <!-- Text input for Password -->
+                    <div class="form-control">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <!-- Save Password Button -->
+                    <div class="form-control full-width">
+                        <button class="btn" type="submit">Save Password</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
